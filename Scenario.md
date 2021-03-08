@@ -1,3 +1,0 @@
-Mike is an obese software engineer who has decided to train his body, and to lost weight. He doesn’t want to spend money on hiring a personal trainer because he has a great researching skill, he knows which movements are best for him to reach his goal. But he needs to find an application that is able to let him sets up workout templates and constantly reminds him to follow the templates. 
-
-Mike was searching for such application and he found an app named Activafy. Mike was so happy because Activafy is a great web-based system that the users are able to create their own workout templates and synchronize them with their digital calendar. This is exactly what Mike is looking for.
