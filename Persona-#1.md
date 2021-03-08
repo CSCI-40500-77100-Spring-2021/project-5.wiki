@@ -10,8 +10,8 @@ Mike was searching for such application and he found an app named Activafy. Mike
 
 # **User Stories**
 
-1. As a beginner, I want to be able to create my own workout template, so that it is the best suit for my   individual needs.
+1. As a beginner, I need guidance for how to begin my fitness journey.
 
-2. As a busy person, I need an app that allows me to create my own training schedule, so that I can arrange my time properly.
+2. As a working professional, I need an app that allows me to arrange my training sessions that work with my schedule.
 
 3. As a software engineer, I needs an app that able to remind me my training plan, so that I won’t forget about it.
