@@ -1,6 +1,6 @@
 ## Mike, a software engineer
 
-Mike, age 30, is a software engineer in a tech company. He has been working in industry for over 10 years. He was born in NYC, where his father runs a customer service business and his mother is a high school teacher. He has a degree in Computer Science from ABC University.
+Mike, age 30, is a software engineer at a tech company. He has been working in industry for over 10 years. He was born in NYC, where his father runs a customer service business and his mother is a high school teacher. He has a degree in Computer Science from ABC University.
 
 Mike spends most of his time sitting in front of the computer and does not maintain a healthy lifestyle. He is 5'6" and over 250lb. His wife has expressed concern for his health. Mike is aware that he needs to make a change. He is motivated to start exercising in order to improve his health condition.
 
