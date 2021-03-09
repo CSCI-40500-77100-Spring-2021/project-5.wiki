@@ -6,7 +6,7 @@ Tony has been lifting weights at his local gym for several years now, in order t
 
 ## Scenario
 
-As Tony is getting older, he realizes the need for a more balanced and better structured workout routine. He has been thinking of getting more serious in the gym and preparing for a bodybuilding competition. After hearing about Activafy from one of his gym buddies, he decided to download it and commit to his plan. Tony plans on using Activafy to create and track his workout routine, which will help him to prepare for an upcoming “Men’s Over 50” bodybuilding competition.
+As Tony is getting older, he realizes the need for a more balanced and better structured workout routine. He has been thinking of getting more serious in the gym and preparing for a bodybuilding competition. After hearing about Activafy from one of his gym buddies, he decided to try it and commit to his plan. Tony intends on using Activafy to create and track his workout routine, which will help him to prepare for an upcoming “Men’s Over 50” bodybuilding competition.
 
 ## User Stories
 
