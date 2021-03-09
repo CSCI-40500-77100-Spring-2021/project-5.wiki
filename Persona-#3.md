@@ -4,12 +4,12 @@ Karen uses Gmail/Google Calendar and Outlook to plan her schedule, but she is no
 
 # **Scenario**
 
-Karen is particular about the applications she uses and likes them to be easy-to-use and work seamlessly. She prefers not to hire a personal trainer because she prioritizes the cost of her children's education and other family expenses. She wants to maintain her healthy lifestyle despite her busy schedule and try new, effective workouts that minimize her time at the gym. Karen heard about Activafy from her staff. 
+Karen is particular about the applications she uses and likes them to be easy-to-use and work seamlessly. She prefers not to hire a personal trainer because she prioritizes the cost of her children's education and other family expenses. She wants to maintain her healthy lifestyle despite her busy schedule and try new, effective workouts that minimize her time at the gym. Karen heard about Activafy from her staff and downloaded the app based on their positive feedback. Karen uses Activafy to schedule her exercise and synchronize them to her personal (Gmail) and work (Outlook) calendars.
 
 # **User Stories**
 
 1. As a user who is not very tech savvy, I need a simple application that is straightforward to set up and use. 
 
-2. As a working mom, I need to quickly plan out my exercise around my busy schedule. 
+2. As a working mom, I need to quickly plan out my exercise around my busy schedule and set reminders. 
 
 3. As a fitness enthusiast, I want to be able to create an effective training plan.
