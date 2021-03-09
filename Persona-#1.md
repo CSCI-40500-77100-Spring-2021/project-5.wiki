@@ -4,7 +4,7 @@ Mike spends most of his time sitting in front of the computer and does not maint
 
 # **Scenario**
 
-Mike is obese, but wants to turn his life around. His goal is to train his body and lose weight. He prefers not to hire a personal trainer. Mike is a self-starter and is interested in what fitness applications have to offer. As a software engineer, he has high standards and expects quality. He doesn't like steep learning curves and naturally appreciates simplicity and efficiency. Mike is looking for an app that will guide him as he begins his fitness journey. 
+Mike is obese, but wants to turn his life around. His goal is to train his body and lose weight. Mike is a self-starter and is interested in what fitness applications have to offer. As a software engineer, he has high standards and expects quality. He doesn't like steep learning curves and naturally appreciates simplicity and efficiency. Mike is looking for an app that will guide him as he begins his fitness journey. 
 
 Mike came across Activafy during his search for a fitness app. He was so happy because Activafy provides templates with exercises that are beginner friendly. Mike uses the templates as a starting point for his workout plan.
 
