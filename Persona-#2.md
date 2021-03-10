@@ -7,7 +7,9 @@ Ace follows his doctor's advice to exercise daily. He balances the long periods 
 
 ### Initial Version
 
-X
+Ace Ratcliffe is a professional League of Legends player who has won three world championships in the League of Legends World Championship within the past five years. He recently decided to travel abroad for an international tournament in Paris.
+
+However, the doctor's advice comes to his mind, so he doesn't want to drop the workout routines that he has on his computer's Notepad. But he also wants to win the prize of the tournament in Paris. Therefore, he needs something that can make his exercise routines portable and synchronize between his devices and the application. He found Activafy can be the application that solves his problems. But he hopes there can be a simpler way to transfer his workout routines from Notepad to Activafy.
 
 ### Revised Version
 Ace has an upcoming tournament in Paris. As an eSports athlete, he needs to train in order to improve his gaming performance. When traveling, Ace accesses his workout routines on his iPhone. However, he finds this method cumbersome because he must constantly scroll through his training plan. He wants to easily log his workouts and be reminded when to get up, move, and stretch between games. Ace was recommended Activafy by a fellow teammate. Ace uses Activafy to access his workouts on any of his devices with ease.
