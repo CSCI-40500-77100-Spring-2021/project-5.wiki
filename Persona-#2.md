@@ -17,4 +17,4 @@ Ace has an upcoming tournament in Paris. As an eSports athlete, he needs to trai
 ### User Stories
 1. As an eSports player, I need daily reminders for when to exercise, stretch, and/or move. 
 1. As a multi-device user, I need access and control of my fitness plan across all of my devices.
-1. As a X
+1. As a workout novice, I need to have my workout customizable.
