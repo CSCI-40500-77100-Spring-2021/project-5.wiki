@@ -7,6 +7,6 @@ Ace follows his doctor's advice to exercise daily. He balances the long periods 
 Ace has an upcoming tournament in Paris. As an eSports athlete, he needs to train in order to improve his gaming performance. When traveling, Ace accesses his workout routines on his iPhone. However, he finds this method cumbersome because he must constantly scroll through his training plan. He wants to easily log his workouts and be reminded when to get up, move, and stretch between games. Ace was recommended Activafy by a fellow teammate. Ace uses Activafy to access his workouts on any of his devices with ease.
 
 ### User Stories
-1. As an esports player, I want to be able to log in to the application with my email.
-1. As an esports player and exercise beginner, I want to be able to synchronize edited workout routines on my digital calendar to the application.
-1. As an esports player and user, I want to be able to quickly transfer my workout routines from Notepad to the application.
+1. As an eSports player, I need daily reminders for when to exercise, stretch, and/or move. 
+1. As a multi-device user, I need access and control of my fitness plan across all of my devices.
+1. As a X
