@@ -4,7 +4,6 @@ Heera, age 40, is a certified public accountant in Westchester, a suburban area 
 Heera uses Google Calendar and Outlook to plan her schedule, but she is not particularly interested in digital technologies. She gets easily overwhelmed by technical training programs and apps that overload her with information. She doesn't have a lot of leisure time and likes to have her workouts set out for her. She pays for a monthly gym membership and exercises on a weekly basis. She likes to go to the gym and complete her workout without too much thought.
 
 ## **Scenario**
-### Initial Version
 Heera is particular about the applications she uses and likes them to be easy-to-use and work seamlessly. She prefers not to hire a personal trainer because she prioritizes the cost of her children's education and other family expenses. She wants to maintain her healthy lifestyle despite her busy schedule and try new, effective workouts that minimize her time at the gym. Heera heard about Activafy from her staff and downloaded the app based on their positive feedback. Heera uses Activafy to schedule her exercise and synchronize them to her personal (Google) and work (Outlook) calendars.
 
 ### **User Stories**
