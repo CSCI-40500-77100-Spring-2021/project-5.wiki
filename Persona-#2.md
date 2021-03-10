@@ -1,4 +1,4 @@
-## Ace, a professional League of Legends player
+## Ace, an eSports athlete
 Ace, age 24, is a professional League of Legends (an online team-based strategy game) player. He was born in the small village of Matakana in New Zealand, where his father is a farmer and his mother is a florist. Ace obtained a degree in Mathematics from the University of Auckland. He became a full-time streamer upon graduation and later joined the team Domin8ors as their leader. He has won 3 world championship titles within the past 5 years.
 
 Ace follows his doctor's advice to exercise daily. He balances the long periods of sitting down from playing video games with personalized workouts that he has stored on a notepad application that he primarily uses on his desktop. He is familiar with fitness applications, but has avoided them because of unnecessary features and constant advertising.
