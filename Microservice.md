@@ -2,7 +2,6 @@
 Description of the design, including diagrams
 
 ## Instructions
-//Document REST API for the microservice
 
 **Background of our Microservice:**
 The microservice that we have created is a login authentication system for Activafy. Activafy is the name of our application. This login authentication system is implemented independently which means that it will not affect other services in our application. It is built by using node.js for server site code. It is using react for the frontend and mongoDB for the database. 
