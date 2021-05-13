@@ -2,6 +2,7 @@
 Description of the design, including diagrams
 ![Diagram](https://user-images.githubusercontent.com/78502763/118081546-8ea4f980-b389-11eb-91c3-237b77ed8cb2.png)
 
+**Description of the design**: above diagram shows the design logic behind our login system. The forum in the login page has responsibility to read user input and send them to the database for checking the user’s credential. The home page accession will only be given to the users whose credential are matched. 
 ## Instructions
 
 **Background of our Microservice:**
