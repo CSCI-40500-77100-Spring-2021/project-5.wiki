@@ -1,6 +1,6 @@
 ## Design
 Description of the design, including diagrams
-
+![Diagram](https://user-images.githubusercontent.com/78502763/118081546-8ea4f980-b389-11eb-91c3-237b77ed8cb2.png)
 
 ## Instructions
 
