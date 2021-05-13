@@ -1,7 +1,7 @@
 ## Design
 Description of the design, including diagrams
 
-/Users/jinxlin/Desktop/Diagram.png
+
 ## Instructions
 
 **Background of our Microservice:**
