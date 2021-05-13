@@ -7,8 +7,7 @@ Description of the design, including diagrams
 The microservice that we have created is a login authentication system for Activafy. Activafy is the name of our application. This login authentication system is implemented independently which means that it will not affect other services in our application. It is built by using node.js for server site code. It is using react for the frontend and mongoDB for the database. 
 
 **Dependencies:**
-Bcryptjs / express / is-empty / jsonwebtoken / cors / mongoose / passport / body-parser /
-dotENV / validator / Serverless Offline plugin
+[Bcryptjs, express, is-empty, jsonwebtoken, cors, mongoose, passport, body-parser, dotENV, validator, Serverless Offline plugin]
 
 **How to communicate with the microservice:**
 Users can enter the curl: https://main.d2af9rskufe0yo.amplifyapp.com in any browser of their choice. The url will lead users to our login authentication system page. The page will require the users to enter their Email address and password. The system will read the users input and temporary stores the user input data, and then waiting for the next action from the users. Once the users click on the Login button, the onSubmit event will be triggered. The users’ input data will be POST to https://z742iylyt5.execute-api.us-east-1.amazonaws.com/dev/users/login.
