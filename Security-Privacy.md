@@ -1,3 +1,5 @@
 ## Description
 
+Because Activafy is a health-oriented application, we published a terms-of-service document that users must agree to in order to use our product.
+
 ## Implementation
