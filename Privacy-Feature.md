@@ -4,7 +4,7 @@ Because Activafy is a health-oriented application, we published a terms-of-servi
 
 ## Implementation
 
-# Your Account with Activafy
+### Your Account with Activafy
 
 To use our services, you will need to create a user account with Activafy. Here are a few rules about account with us.
 
